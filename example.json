@@ -1,0 +1,9 @@
+{
+  "events": [
+    {"turn":1,"kind":"customer","set":{"width":"wide","use":"dry-indoor","budget":{"currency":"CNY","minor":40000}}},
+    {"turn":2,"kind":"recommend","id":"r1","sku":"S17-W","depends_on":["width","use","budget"]},
+    {"turn":3,"kind":"customer","set":{"channel":"online"}},
+    {"turn":4,"kind":"customer","set":{"use":"wet-outdoor","budget":{"currency":"CNY","minor":35000}}},
+    {"turn":5,"kind":"abstain","reason":"no-supported-match"}
+  ]
+}
